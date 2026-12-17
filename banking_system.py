@@ -51,11 +51,11 @@ def banking_withdraw(withdraw, balance):
     
     while True:
         if withdraw < 100:
-            print("Insufficient Fund, please try again!")
+            print("Withdraw should be above ₦100")
             withdraw = int(input("Enter withdraw Amount: "))
             continue
         elif withdraw > balance:
-            print("Withdraw should be above ₦100")
+            print("Insufficient Fund, please try again!")
             withdraw = int(input("Enter withdraw Amount: "))
             continue
         else:
